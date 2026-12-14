@@ -21,7 +21,7 @@
     "vue-tsc": "^3.3.14"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@vueuse/core": "^15.0.0",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.94.0",
