@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.94.0",
     "typescript": "^5.9.3",
